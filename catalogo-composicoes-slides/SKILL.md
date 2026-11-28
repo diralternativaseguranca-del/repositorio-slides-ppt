@@ -25,7 +25,7 @@ Escreva a tabela antes de qualquer código:
 | 1 | Reinventando a solidariedade | abertura | L02 | foto mãos (A1) |
 | 2 | … | | | |
 
-Papéis: **abertura · divisória · impacto · conteúdo · dados · fechamento**. Para cada layout escolhido, **abra a prancha dele** (pasta `Catálogo de composições`, arquivo `Lxx_….jpg`) e olhe os exemplos reais antes de construir.
+Papéis: **abertura · divisória · impacto · conteúdo · dados · fechamento**. Para cada layout escolhido, **abra a prancha dele** (pasta `Catálogo de composições`, dentro da pasta desta skill, arquivo `Lxx_….jpg`) e olhe os exemplos reais antes de construir.
 
 ### 3. Confira as regras de ritmo no storyboard
 Só passe para o código se a tabela cumprir todas:

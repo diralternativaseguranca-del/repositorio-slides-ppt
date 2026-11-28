@@ -4,7 +4,7 @@ Duas skills para o Claude montarem e revisarem apresentações (.pptx) com cuida
 
 | Skill | Para que serve |
 |---|---|
-| [`catalogo-composicoes-slides`](catalogo-composicoes-slides/) | Catálogo de 21 composições de slide (abertura, divisória, impacto, conteúdo, dados, fechamento) com medidas, regras de ritmo e receitas em pptxgenjs. Use **antes** de montar o deck, para planejar o roteiro escolhendo um layout por slide. As pranchas `Lxx_….jpg` com exemplos reais de cada layout serão adicionadas em breve. |
+| [`catalogo-composicoes-slides`](catalogo-composicoes-slides/) | Catálogo de 21 composições de slide (abertura, divisória, impacto, conteúdo, dados, fechamento) com medidas, regras de ritmo e receitas em pptxgenjs. Use **antes** de montar o deck, para planejar o roteiro escolhendo um layout por slide. Inclui, na pasta `Catálogo de composições`, as pranchas `Lxx_….jpg` com exemplos reais de cada layout, a prancha `X00` do que não copiar e o arquivo `receitas.js`. |
 | [`revisor-design-slides`](revisor-design-slides/) | Controle de qualidade: mede o .pptx (tipografia, tracking, entrelinha, hierarquia, grid, texto x imagem, paleta), olha cada slide renderizado e corrige até passar. Use **depois** de gerar ou editar o deck. |
 
 ## Como instalar no Claude
